@@ -1,5 +1,5 @@
 ---
-title: "Who should FirstHarbor's counselors watch most closely?"
+title: "Who should counselors watch most closely?"
 subtitle: "Who gets the close-monitoring slots when counselor time is scarce · K6 distress and serious thoughts of suicide · NSDUH 2022–2024"
 author: "Jose Michael Rubio · AII 600 · 2 December 2026"
 format:
@@ -19,7 +19,7 @@ The counselor decides. A client with active intent goes to emergency services fi
 
 Counselor time is the constraint: 46% of psychologists have no openings for new patients, and 40% have a waitlist (APA, 2025).
 
-A model with four more intake answers did not clearly beat K6 alone, so the list is sorted by K6.
+I rejected a model with four more intake answers. Its gain over K6 alone could be zero, and because age is one of its answers, it gave a slot to 81% of at-risk clients aged 18–25 but 10% of those 65 and over (2023). The list is sorted by K6.
 
 Next step: each practice's own capacity, and a legal read on whether a sorted list stays outside FDA device rules.
 
@@ -29,7 +29,7 @@ Next step: each practice's own capacity, and a legal read on whether a sorted li
 
 If counselors can watch **1 in 5** new clients, sorting by K6 gives a slot to **56% of at-risk clients** (95% interval 52.7–59.5%), against 20% at random: **7.1 at-risk clients per 100 new clients, against 2.5**. Held-out 2023; 2024 gives 55%.
 
-The five-answer model reaches 59%. The gain, 2.7 points, has an interval of −0.9 to 3.9.
+The rejected five-answer model reaches 59%. The gain, 2.7 points, has an interval of −0.9 to 3.9.
 
 ## Risk
 
@@ -47,4 +47,4 @@ A perfect screen would give every at-risk client a slot once 13% of clients can 
 
 **Better predictors are worth up to 5.6 more at-risk clients on close monitoring per 100 new clients.** More capacity is worth 1.8 per 100 for each extra 10% watched (20% to 30%).
 
-Four more survey answers added 2.7 points in 2023 and 1.6 in 2024, which the data cannot tell from zero. Better answers are worth more, such as a client's first-week conversations in FirstHarbor.
+Four more survey answers added 2.7 points in 2023 and 1.6 in 2024, which the data cannot tell from zero. Better answers are worth more, such as a client's first-week conversations in a between-sessions app.
