@@ -17,8 +17,6 @@ format:
 
 The counselor decides. A client with active intent goes to emergency services first, not into the list.
 
-Counselor time is the constraint: 46% of psychologists have no openings for new patients, and 40% have a waitlist (APA, 2025).
-
 I rejected a model with four more intake answers. Its gain over K6 alone could be zero, and because age is one of its answers, it gave a slot to 81% of at-risk clients aged 18–25 but 10% of those 65 and over (2023). The list is sorted by K6.
 
 Next step: each practice's own capacity, and a legal read on whether a sorted list stays outside FDA device rules.
