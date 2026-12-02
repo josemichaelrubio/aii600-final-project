@@ -1,6 +1,6 @@
 ---
 title: "Who should counselors watch most closely?"
-subtitle: "Who gets the close-monitoring slots when counselor time is scarce · K6 distress and serious thoughts of suicide · NSDUH 2022–2024"
+subtitle: "When counselor time is scarce: can a few intake answers pick out who has serious thoughts of suicide? · Answers and thoughts self-reported in the same NSDUH interview, 2022–2024"
 author: "Jose Michael Rubio · AII 600 · 2 December 2026"
 format:
   revealjs:
